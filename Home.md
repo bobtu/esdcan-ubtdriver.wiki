@@ -29,7 +29,3 @@ drv and env setup
 `Net   1: ID=CAN_PCI331 (1 ports) Serial no.: N/A Versions (hex): Lib=4.0.00 Drv=3.A.01`
 `HW=1.1.04 FW=0.C.24 (0.0.00)...`
 
-more info
----
-[pci200_pci331_setup_32bit.sh](pci200_pci331_setup_32bit.sh)
-[pci200_pci331_setup_64bit.sh](pci200_pci331_setup_64bit.sh)
