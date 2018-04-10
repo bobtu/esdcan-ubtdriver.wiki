@@ -1,7 +1,6 @@
 esd CAN PCI 200 series and PCI 331 series linux driver setup
 ===
 
-
 ubuntu specific
 ---
 1. Install Ubuntu 14.04 `lsb_release -a` (`uname -r` kernel 3.19.0-25-generic, `uname -m` i686 32 bit).
@@ -9,10 +8,7 @@ ubuntu specific
 
 drv compile
 ---
-1. Copy following 2 files to ~ directory via WinSCP, and `tar -zxv -f esdcan-pci331-linux-2.6.x-x86-3.10.1.tgz.tar` it to ~.
-esdcan-pci331-linux-2.6.x-x86-3.10.1.tgz.tar
-esdcan-pci200-linux-2.6.x-x86-3.10.1.tgz.tar
-the driver file can be downloaded from esd.eu web site.
+1. Copy following 2 files to ~ directory via WinSCP, and `tar -zxv -f esdcan-pci331-linux-2.6.x-x86-3.10.1.tgz.tar` it to ~. (e.g. for 32 bit driver, there are esdcan-pci331-linux-2.6.x-x86-3.10.1.tgz.tar and esdcan-pci200-linux-2.6.x-x86-3.10.1.tgz.tar). The driver file can be downloaded from <www.esd.eu> web site.
 
 2. To build kernel driver, `cd esdcan-pci331-linux-2.6.x-x86-3.10.1 && sudo make` or `sudo make all`, ignore any warning message. There will be *esdcan-pci331.ko* or *esdcan-pci200.ko* file created in directory src.
 
